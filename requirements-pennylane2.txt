@@ -1,0 +1,8 @@
+# The beta needs matching pre-release builds of its compiler and simulator.
+pennylane2==2.0.0b1
+pennylane_catalyst==0.16.0b3
+pennylane_lightning==0.46.0b3
+numpy==2.5.5
+anthropic>=2.21,<3
+pytest
+pytest-xdist

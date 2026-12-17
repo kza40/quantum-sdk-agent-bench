@@ -1,0 +1,9 @@
+import dimod
+
+
+def cheapest_k_cqm(costs, k):
+    """Pick at least k items at minimum total cost. Variables are the integers 0..n-1."""
+    x = dimod.Binaries(range(len(costs)))
+    cqm = dimod.ConstrainedQuadraticModel()
+    cqm.set_objective(sum(c * v for c, v in zip(costs, x)))
+    return cqm

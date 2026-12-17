@@ -1,0 +1,4 @@
+dwave-ocean-sdk==9.6.0
+anthropic>=2.21,<3
+pytest
+pytest-xdist
